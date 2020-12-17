@@ -18,11 +18,21 @@ SystemUser
 
 ## Usage
 
-**WebApi:**
+### WebApi:
 
+**Request**
 `https://{{baseurl}}/api/data/v9.1/systemusers(00000000-0000-0000-0000-000000000000)/Microsoft.Dynamics.CRM.driv_GetUserTimezone`
 
-**Power Automate:**
+**Response**
+```
+{
+    "@odata.context": "https://{{baseurl}}/api/data/v9.1/$metadata#Microsoft.Dynamics.CRM.driv_GetUserTimezoneResponse",
+    "TimezoneCode": 35,
+    "TimezoneName": "Eastern Standard Time"
+}
+```
+
+### Power Automate:
 
 ![bound-action-trigger](https://github.com/drivardxrm/Dataverse-CustomApis/blob/main/images/bound_action.png)
 
