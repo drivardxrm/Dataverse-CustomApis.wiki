@@ -21,8 +21,8 @@ This API is used to retrieve an Environment Variable value for a given key.
 
 ## Usage
 
-**WebApi:**
-
+### WebApi:
+**Request**
 `https://{{baseurl}}/api/data/v9.1/driv_GetEnvironmentVariable`
 ```
 {
@@ -30,7 +30,20 @@ This API is used to retrieve an Environment Variable value for a given key.
 }
 ```
 
-**Power Automate:**
+**Response**
+```
+{
+    "@odata.context": "https://{{baseurl}}/api/data/v9.1/$metadata#Microsoft.Dynamics.CRM.driv_GetEnvironmentVariableResponse",
+    "Exists": true,
+    "ValueString": "yes",
+    "ValueDecimal": null,
+    "ValueBool": true,
+    "Type": 100000002,
+    "TypeName": "Boolean"
+}
+```
+
+### Power Automate:
 
 ![unbound-action-trigger](https://github.com/drivardxrm/Dataverse-CustomApis/blob/main/images/unboundaction.png)
 
