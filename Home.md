@@ -5,5 +5,6 @@
 * [GetEnvironmentVariable ](https://github.com/drivardxrm/Dataverse-CustomApis/wiki/GetEnvironmentVariable)
 * [GetLocalizedChoiceLabel](https://github.com/drivardxrm/Dataverse-CustomApis/wiki/GetLocalizedChoiceLabel)
 * [GetTableInfo](https://github.com/drivardxrm/Dataverse-CustomApis/wiki/GetTableInfo)
+* [GetSetting](https://github.com/drivardxrm/Dataverse-CustomApis/wiki/GetSetting)
 * [GetUserTimezone](https://github.com/drivardxrm/Dataverse-CustomApis/wiki/GetUserTimezone)
 * [RemoveDiacritics](https://github.com/drivardxrm/Dataverse-CustomApis/wiki/RemoveDiacritics)
