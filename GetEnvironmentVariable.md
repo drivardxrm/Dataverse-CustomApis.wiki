@@ -15,7 +15,8 @@ This API is used to retrieve an Environment Variable value for a given key.
 | **Exists**            |  Boolean   |  Returns true if the value exists                                           |
 | **ValueString**            |  String   |  The string value of the environment variable. (Always populated)                                           |
 | **ValueDecimal**           |  Decimal   |  The decimal value of the environment variable if the Type is 'Decimal'                                         |
-| **ValueBool**            |  Boolean   |  The boolean value of the environment variable if the Type is 'Boolean'                                            |
+| **ValueBool**            |  Boolean   |  The boolean value of the environment variable if the Type is 'Boolean'                                      |
+| **ValueSecret**            |  String |  Resolved secret value from KeyVault                                      |
 | **Type**            |  Picklist   |  Returns the optionset value of the Environment Variable type. (String-100000000, Number-100000001, Boolean-100000002,JSON-100000003) |
 | **TypeName**            |  String   |  Return the label of the Environment Variable type   |                                       |
 
