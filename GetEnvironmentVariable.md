@@ -51,3 +51,9 @@ This API is used to retrieve an Environment Variable value for a given key.
 ![GetEnvironmentVariable-Flow-Request](https://github.com/drivardxrm/Dataverse-CustomApis/blob/main/images/GetEnvironmentVariable.png)
 
 ![GetEnvironmentVariable-Flow-Response](https://github.com/drivardxrm/Dataverse-CustomApis/blob/main/images/GetEnvironmentVariable_result.png)
+
+v1.2022.01.62 : Added support for Secret Datatatype
+Environment Variable of type **Secret** will be resolved from Keyvault in '**ValueSecret**' response property  
+
+
+
