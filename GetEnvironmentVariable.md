@@ -56,5 +56,7 @@ This API is used to retrieve an Environment Variable value for a given key.
 
 Environment Variable of type **Secret** will be resolved from Keyvault in '**ValueSecret**' response property  
 
+![GetEnvironmentVariable_KV](https://user-images.githubusercontent.com/38399134/150623923-aea5c858-6a49-4421-bf83-728d014ed875.png)
+
 
 
